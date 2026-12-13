@@ -1,0 +1,5 @@
+opencv-python>=4.8
+onnxruntime>=1.16
+numpy
+pyzmq
+matplotlib

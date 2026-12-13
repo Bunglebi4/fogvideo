@@ -1,0 +1,1 @@
+{"n_events": 1104, "lat_med": NaN, "lat_p95": NaN, "useful": 0.0, "lost": 0.21467391304347827, "degraded": 0.7841530054644809, "cloud_share": 0.0, "traffic_mbps": 0.0, "db": {"n": 1264, "ins_ms_per_event": 0.1142828408497773}, "db_bytes": 73728}

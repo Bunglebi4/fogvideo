@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/*.avi
+data/*.onnx
+data/*.db
+data/*.db.stats.json
+data/rt_*_?.json
+data/rt_*_??.json
